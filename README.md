@@ -1,4 +1,5 @@
-# JSONLD2HTHML-Cards
+# jsonld2html-cards
+
 Render Schema.org JSON-LD into HTML with minimal dependencies by using Mustache templates.
 
 ```
@@ -170,3 +171,10 @@ To add a new test, do the following:
 
 1. Insert your JSON-LD source file `<your-file-name>.json` in the `test/_files` folder.
 2. Open `test/output/rendered_cards.html` and inspect manually
+
+
+## Acknowledgements
+
+The project has received funding from the European Union's Horizon 2020 research and innovation program under grant agreement No 101092990.
+
+See also https://nlnet.nl/project/StructuredEmail/
